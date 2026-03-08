@@ -1,0 +1,779 @@
+{
+  "exported_at": "2026-03-08T10:30:00.000000+00:00",
+  "stats": {
+    "total": 24,
+    "by_site": [
+      ["indeed", 6],
+      ["linkedin", 5],
+      ["glassdoor", 3],
+      ["WeWorkRemotely", 2],
+      ["Wellfound", 1],
+      ["Talent.com", 1],
+      ["Startup.jobs", 1],
+      ["Remotive", 1],
+      ["RemoteOK", 1],
+      ["JustRemote", 1],
+      ["Himalayas", 1],
+      ["Arc.dev", 1]
+    ],
+    "pending_detail": 0,
+    "with_description": 24,
+    "detail_errors": 0,
+    "scored": 24,
+    "unscored": 0,
+    "score_distribution": [
+      [10, 2],
+      [9, 4],
+      [8, 8],
+      [7, 6],
+      [6, 4]
+    ],
+    "tailored": 10,
+    "untailored_eligible": 10,
+    "tailor_exhausted": 0,
+    "with_cover_letter": 9,
+    "cover_exhausted": 0,
+    "applied": 7,
+    "apply_errors": 0,
+    "ready_to_apply": 2
+  },
+  "config": {
+    "profile": {
+      "personal": {
+        "full_name": "Priya Patel",
+        "preferred_name": "Priya",
+        "email": "priya.patel@example.co.uk",
+        "phone": "+44 7700 900123",
+        "city": "Bristol",
+        "province_state": "",
+        "country": "United Kingdom",
+        "linkedin_url": "https://linkedin.com/in/priyapatel-mktg",
+        "github_url": "",
+        "portfolio_url": "https://priyapatel.co.uk"
+      },
+      "experience": {
+        "years_of_experience_total": "4",
+        "education_level": "BA (Hons) Marketing — University of Bristol",
+        "target_role": "Digital Marketing Manager",
+        "current_job_title": "Senior Marketing Executive",
+        "current_company": "Bright Pixel Agency"
+      },
+      "compensation": {
+        "salary_expectation": "52000",
+        "salary_currency": "£",
+        "salary_range_min": "45000",
+        "salary_range_max": "62000"
+      },
+      "availability": {
+        "earliest_start_date": "4 weeks notice",
+        "available_for_full_time": "Yes",
+        "available_for_contract": "Yes"
+      },
+      "work_authorization": {
+        "legally_authorized_to_work": "Yes",
+        "require_sponsorship": "No"
+      },
+      "skills_boundary": {
+        "languages": [
+          "Google Ads",
+          "Meta Ads",
+          "Google Analytics 4",
+          "SQL"
+        ],
+        "frameworks": [
+          "HubSpot",
+          "Mailchimp",
+          "Salesforce Marketing Cloud",
+          "WordPress"
+        ],
+        "devops": [
+          "Google Tag Manager",
+          "Zapier",
+          "Segment",
+          "Looker Studio"
+        ],
+        "databases": [
+          "Ahrefs",
+          "SEMrush",
+          "Hotjar",
+          "Mixpanel"
+        ],
+        "tools": [
+          "Canva",
+          "Figma",
+          "Notion",
+          "Slack",
+          "Asana"
+        ]
+      }
+    },
+    "searches": {
+      "queries": [
+        { "query": "digital marketing manager", "tier": 1 },
+        { "query": "marketing manager", "tier": 1 },
+        { "query": "growth marketing manager", "tier": 2 },
+        { "query": "content marketing manager", "tier": 2 },
+        { "query": "demand generation manager", "tier": 2 },
+        { "query": "SEO manager", "tier": 3 },
+        { "query": "marketing lead", "tier": 3 }
+      ],
+      "locations": [
+        { "location": "Bristol, UK", "remote": false },
+        { "location": "London, UK", "remote": false },
+        { "location": "Remote", "remote": true }
+      ],
+      "country": "United Kingdom",
+      "boards": [
+        "indeed",
+        "linkedin",
+        "glassdoor",
+        "google"
+      ],
+      "defaults": {
+        "results_per_site": 100,
+        "hours_old": 168
+      },
+      "exclude_titles": [
+        "VP",
+        "director",
+        "intern",
+        "chief marketing officer",
+        "CMO"
+      ]
+    },
+    "env": {
+      "llm_configured": true,
+      "scoring_provider": "Gemini (gemini-2.5-flash)",
+      "writer_configured": true,
+      "writer_provider": "OpenAI (gpt-4.1)",
+      "capsolver_configured": false,
+      "proxy_configured": false
+    },
+    "sites": {
+      "boards": [
+        "Indeed",
+        "LinkedIn",
+        "Glassdoor",
+        "ZipRecruiter",
+        "Google Jobs"
+      ],
+      "search": [
+        "Talent.com",
+        "Reed.co.uk",
+        "Totaljobs",
+        "CV-Library",
+        "Dice",
+        "SimplyHired",
+        "PowerToFly",
+        "Startup.jobs",
+        "WelcomeToTheJungle",
+        "Otta"
+      ],
+      "static": [
+        "RemoteOK",
+        "WeWorkRemotely",
+        "Remotive",
+        "JustRemote",
+        "Himalayas",
+        "Working Nomads",
+        "Remote.co",
+        "Nodesk",
+        "DynamiteJobs",
+        "4DayWeek",
+        "Hacker News Jobs",
+        "BuiltIn Remote",
+        "Wellfound",
+        "Arc.dev",
+        "Jobgether",
+        "TopStartups",
+        "Jobspresso",
+        "FlexJobs"
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "url": "https://uk.linkedin.com/jobs/view/digital-marketing-manager-at-monzo-4130281956",
+      "title": "Digital Marketing Manager",
+      "salary": "£55,000–£68,000/yearly",
+      "description": "Lead Monzo's digital marketing strategy across paid search, social, display, and email channels. You'll own the full performance marketing funnel from acquisition through to activation, working with our data team to optimise CAC and LTV. We're looking for someone obsessed with data-driven decision making who can scale our growth in the UK market.",
+      "location": "London, UK (Remote)",
+      "site": "linkedin",
+      "fit_score": 10,
+      "score_reasoning": "Perfect match — digital marketing manager at a leading UK fintech. Performance marketing, data-driven optimisation, and full-funnel ownership align precisely with candidate's experience and target role.",
+      "application_url": "https://uk.linkedin.com/jobs/view/digital-marketing-manager-at-monzo-4130281956/apply",
+      "tailored_resume_path": "tailored_resumes/digital_marketing_manager_monzo.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\nlinkedin.com/in/priyapatel-mktg | priyapatel.co.uk\n\nSUMMARY\nData-driven digital marketing manager with 4 years of experience scaling performance marketing campaigns across paid search, social, and email. Track record of reducing CAC by 32% while growing acquisition volume at a high-growth agency. Passionate about using analytics to drive marketing decisions.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Manage £200K+ monthly paid media spend across Google Ads, Meta, and LinkedIn for B2C fintech clients\n• Reduced client CAC by 32% through systematic A/B testing and audience optimisation\n• Built automated reporting dashboards in Looker Studio tracking full-funnel metrics from impression to conversion\n• Led migration to GA4, implementing custom event tracking that improved attribution accuracy by 40%\n\nMarketing Executive — Digital Spark Ltd (2022–2023)\n• Executed multi-channel campaigns across paid search, social, and email for 8 UK brands\n• Grew email subscriber base by 15K through optimised lead magnets and nurture sequences\n• Managed HubSpot marketing automation workflows processing 50K+ contacts\n\nSKILLS\nGoogle Ads, Meta Ads, Google Analytics 4, HubSpot, Mailchimp, Google Tag Manager, Looker Studio, Ahrefs, SEMrush, SQL, Canva, WordPress, Zapier, Segment\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol (2018–2022)",
+      "cover_letter_path": "cover_letters/digital_marketing_manager_monzo.md",
+      "cover_letter_text": "Dear Hiring Manager,\n\nI'm writing to apply for the Digital Marketing Manager role at Monzo. As a long-time Monzo customer and a performance marketer who's spent the last four years scaling acquisition campaigns for UK fintech brands, this role feels like a natural fit.\n\nIn my current role at Bright Pixel Agency, I manage over £200K in monthly paid media spend and have reduced client CAC by 32% through rigorous testing and data-driven optimisation. I've built full-funnel reporting systems and led the transition to GA4 — skills I'd bring directly to Monzo's growth objectives.\n\nWhat excites me most is the opportunity to own the full acquisition-to-activation funnel at a company I genuinely admire. I'd love to discuss how my experience can contribute to Monzo's continued growth.\n\nBest regards,\nPriya Patel",
+      "applied_at": "2026-03-07T11:30:00.000000+00:00",
+      "apply_status": "applied",
+      "apply_error": null,
+      "discovered_at": "2026-03-06T08:15:22.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-06T08:15:22+00:00"},
+        {"event": "scored", "timestamp": "2026-03-06T08:45:00+00:00", "detail": "Score: 10/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-06T10:00:00+00:00"},
+        {"event": "cover_letter_generated", "timestamp": "2026-03-06T10:12:00+00:00"},
+        {"event": "applied", "timestamp": "2026-03-07T11:30:00+00:00", "detail": "Application submitted via LinkedIn"},
+        {"event": "viewed", "timestamp": "2026-03-08T09:15:00+00:00", "detail": "Application viewed by recruiter"}
+      ]
+    },
+    {
+      "url": "https://uk.indeed.com/viewjob?jk=8f2a3b4c5d6e7f80",
+      "title": "Growth Marketing Manager",
+      "salary": "£50,000–£62,000/yearly",
+      "description": "Depop is looking for a Growth Marketing Manager to drive user acquisition and engagement across our platform. You'll own paid channels (Google, Meta, TikTok), CRM lifecycle campaigns, and conversion rate optimisation. The ideal candidate thrives in a fast-paced environment and has experience scaling consumer brands in the UK.",
+      "location": "London, UK (Hybrid/Remote)",
+      "site": "indeed",
+      "fit_score": 10,
+      "score_reasoning": "Excellent match — growth marketing at a well-known UK consumer brand. Multi-channel paid media, CRM, and CRO all align with candidate's core skills. Hybrid/remote London role within salary range.",
+      "application_url": "https://uk.indeed.com/viewjob?jk=8f2a3b4c5d6e7f80&apply",
+      "tailored_resume_path": "tailored_resumes/growth_marketing_manager_depop.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\n\nSUMMARY\nGrowth marketing manager with 4 years driving user acquisition across paid channels and CRM for consumer brands. Proven ability to scale campaigns on Google, Meta, and TikTok while optimising conversion funnels.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Scaled paid acquisition campaigns for consumer brands, achieving 3.2x ROAS on average\n• Built CRM lifecycle campaigns in HubSpot increasing retention by 22%\n• Led A/B testing programme across landing pages, achieving 18% uplift in conversion rates\n\nSKILLS\nGoogle Ads, Meta Ads, TikTok Ads, CRM/Lifecycle Marketing, HubSpot, CRO, GA4, SQL\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol",
+      "cover_letter_path": "cover_letters/growth_marketing_manager_depop.md",
+      "cover_letter_text": "Dear Hiring Manager,\n\nI'm excited to apply for the Growth Marketing Manager role at Depop. I've spent the last four years scaling acquisition campaigns for consumer brands across Google, Meta, and TikTok — exactly the channels this role focuses on.\n\nAt Bright Pixel, I've consistently delivered strong ROAS while building CRM lifecycle campaigns that improve retention. I'm passionate about the intersection of data and creativity, and I'd love to bring that energy to Depop's growth team.\n\nBest regards,\nPriya Patel",
+      "applied_at": "2026-03-07T14:00:00.000000+00:00",
+      "apply_status": "applied",
+      "apply_error": null,
+      "discovered_at": "2026-03-05T22:30:15.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-05T22:30:15+00:00"},
+        {"event": "scored", "timestamp": "2026-03-06T00:00:00+00:00", "detail": "Score: 10/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-06T09:30:00+00:00"},
+        {"event": "cover_letter_generated", "timestamp": "2026-03-06T09:45:00+00:00"},
+        {"event": "applied", "timestamp": "2026-03-07T14:00:00+00:00", "detail": "Application submitted via Indeed"},
+        {"event": "viewed", "timestamp": "2026-03-08T08:45:00+00:00", "detail": "Application viewed by hiring manager"},
+        {"event": "replied", "timestamp": "2026-03-08T10:00:00+00:00", "detail": "Recruiter responded — scheduling phone screen"}
+      ]
+    },
+    {
+      "url": "https://uk.linkedin.com/jobs/view/marketing-manager-at-octopus-energy-4128773410",
+      "title": "Marketing Manager — Brand & Campaigns",
+      "salary": "£48,000–£58,000/yearly",
+      "description": "Join Octopus Energy's marketing team to lead brand campaigns and drive awareness across the UK. You'll plan and execute integrated campaigns spanning digital, OOH, partnerships, and PR. We want someone creative, analytical, and passionate about the green energy transition.",
+      "location": "London, UK (Hybrid)",
+      "site": "linkedin",
+      "fit_score": 9,
+      "score_reasoning": "Strong match — marketing manager at a leading UK brand. Campaign planning and multi-channel execution align well. Hybrid London role with competitive salary. Green energy sector is a plus.",
+      "application_url": "https://uk.linkedin.com/jobs/view/marketing-manager-at-octopus-energy-4128773410/apply",
+      "tailored_resume_path": "tailored_resumes/marketing_manager_octopus.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\n\nSUMMARY\nMarketing manager with 4 years leading integrated brand campaigns across digital, partnerships, and PR. Experience driving awareness and engagement for consumer brands through data-informed creative strategy.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Planned and executed integrated campaigns across digital, social, and PR for 6 UK consumer brands\n• Managed brand refresh project resulting in 25% increase in unaided brand awareness\n• Coordinated cross-functional teams including creative, media, and analytics\n\nSKILLS\nBrand Strategy, Campaign Planning, Digital Marketing, PR, Google Analytics, HubSpot, Canva, Figma\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol",
+      "cover_letter_path": "cover_letters/marketing_manager_octopus.md",
+      "cover_letter_text": "Dear Hiring Manager,\n\nI'm applying for the Marketing Manager role at Octopus Energy. As someone passionate about sustainability and experienced in leading integrated brand campaigns, I'd love to help drive awareness of Octopus's mission.\n\nI bring four years of campaign planning across digital, social, and PR, with a strong analytical mindset. I've managed brand refreshes that delivered measurable uplifts in awareness and engagement.\n\nBest regards,\nPriya Patel",
+      "applied_at": "2026-03-06T16:45:00.000000+00:00",
+      "apply_status": "applied",
+      "apply_error": null,
+      "discovered_at": "2026-03-04T14:22:33.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-04T14:22:33+00:00"},
+        {"event": "scored", "timestamp": "2026-03-04T14:50:00+00:00", "detail": "Score: 9/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-05T09:00:00+00:00"},
+        {"event": "cover_letter_generated", "timestamp": "2026-03-05T09:20:00+00:00"},
+        {"event": "applied", "timestamp": "2026-03-06T16:45:00+00:00", "detail": "Application submitted via LinkedIn"},
+        {"event": "viewed", "timestamp": "2026-03-07T11:00:00+00:00", "detail": "Application viewed by recruiter"}
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.co.uk/job-listing/content-marketing-manager-canva-JV_IC2671300_KO0,25_KE26,31.htm",
+      "title": "Content Marketing Manager",
+      "salary": "£50,000–£65,000/yearly",
+      "description": "Canva is hiring a Content Marketing Manager to lead our UK content strategy. You'll create and manage editorial calendars, produce high-quality blog content, whitepapers, and webinars that drive organic traffic and thought leadership. Experience with SEO-led content strategy and B2B marketing is essential.",
+      "location": "London, UK (Remote)",
+      "site": "glassdoor",
+      "fit_score": 9,
+      "score_reasoning": "Excellent fit — content marketing leadership at a global brand. SEO and content strategy skills match well. Remote London role with premium salary. Great career move into content leadership.",
+      "application_url": null,
+      "tailored_resume_path": "tailored_resumes/content_marketing_manager_canva.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\n\nSUMMARY\nContent-focused marketing manager with 4 years building SEO-driven content strategies that drive organic traffic and qualified leads. Experience creating editorial calendars, managing content production, and measuring impact.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Developed content strategies for 5 B2B clients, growing organic traffic by an average of 45%\n• Managed editorial calendars spanning blog, whitepaper, and webinar content\n• Used Ahrefs and SEMrush to identify high-opportunity keywords and optimise existing content\n\nSKILLS\nContent Strategy, SEO, Ahrefs, SEMrush, WordPress, HubSpot, Google Analytics 4, Canva\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol",
+      "cover_letter_path": "cover_letters/content_marketing_manager_canva.md",
+      "cover_letter_text": "Dear Hiring Manager,\n\nI'm applying for the Content Marketing Manager role at Canva. As someone who uses Canva daily and has spent four years building SEO-led content strategies, this role is incredibly exciting to me.\n\nI've grown organic traffic by 45% for B2B clients through strategic content planning and execution. I'd love to bring this expertise to Canva's UK content operation.\n\nBest regards,\nPriya Patel",
+      "applied_at": "2026-03-07T09:15:00.000000+00:00",
+      "apply_status": "applied",
+      "apply_error": null,
+      "discovered_at": "2026-03-05T07:48:12.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-05T07:48:12+00:00"},
+        {"event": "scored", "timestamp": "2026-03-05T08:10:00+00:00", "detail": "Score: 9/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-05T11:00:00+00:00"},
+        {"event": "cover_letter_generated", "timestamp": "2026-03-05T11:15:00+00:00"},
+        {"event": "applied", "timestamp": "2026-03-07T09:15:00+00:00", "detail": "Application submitted via Glassdoor"}
+      ]
+    },
+    {
+      "url": "https://uk.indeed.com/viewjob?jk=a1b2c3d4e5f67890",
+      "title": "Performance Marketing Manager",
+      "salary": "£45,000–£58,000/yearly",
+      "description": "Deliveroo is looking for a Performance Marketing Manager to own paid acquisition across search, social, and programmatic channels. You'll be responsible for budget allocation, creative testing, and campaign optimisation to drive new customer sign-ups across the UK. Strong analytical skills and experience with large budgets essential.",
+      "location": "London, UK (Hybrid)",
+      "site": "indeed",
+      "fit_score": 9,
+      "score_reasoning": "Strong fit — performance marketing at a household UK brand. Paid acquisition across multiple channels matches candidate's core expertise. London hybrid role within salary expectations.",
+      "application_url": "https://uk.indeed.com/viewjob?jk=a1b2c3d4e5f67890&apply",
+      "tailored_resume_path": "tailored_resumes/performance_marketing_deliveroo.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\n\nSUMMARY\nPerformance marketing manager with 4 years managing six-figure monthly budgets across Google, Meta, and programmatic channels. Proven track record of reducing CAC while scaling acquisition volume.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Managed £200K+ monthly paid media spend across Google Ads, Meta, and programmatic platforms\n• Reduced average CAC by 32% through systematic creative testing and bid optimisation\n• Built automated budget allocation models using GA4 and Looker Studio\n\nSKILLS\nGoogle Ads, Meta Ads, Programmatic (DV360), Budget Management, CRO, GA4, SQL, Looker Studio\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol",
+      "cover_letter_path": "cover_letters/performance_marketing_deliveroo.md",
+      "cover_letter_text": "Dear Hiring Manager,\n\nI'm writing to apply for the Performance Marketing Manager role at Deliveroo. Managing large paid media budgets and optimising for acquisition is what I do best — I've spent the last two years managing £200K+ monthly across Google, Meta, and programmatic channels.\n\nI've reduced CAC by 32% while growing acquisition volume, and I'd love to bring this disciplined, data-driven approach to Deliveroo's growth team.\n\nBest regards,\nPriya Patel",
+      "applied_at": "2026-03-06T10:30:00.000000+00:00",
+      "apply_status": "applied",
+      "apply_error": null,
+      "discovered_at": "2026-03-03T19:05:44.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-03T19:05:44+00:00"},
+        {"event": "scored", "timestamp": "2026-03-03T19:30:00+00:00", "detail": "Score: 9/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-04T08:00:00+00:00"},
+        {"event": "cover_letter_generated", "timestamp": "2026-03-04T08:15:00+00:00"},
+        {"event": "applied", "timestamp": "2026-03-06T10:30:00+00:00", "detail": "Application submitted via Indeed"},
+        {"event": "rejected", "timestamp": "2026-03-08T14:00:00+00:00", "detail": "Position filled — invited to future openings"}
+      ]
+    },
+    {
+      "url": "https://uk.linkedin.com/jobs/view/demand-generation-manager-at-revolut-4129558821",
+      "title": "Demand Generation Manager",
+      "salary": "£52,000–£65,000/yearly",
+      "description": "Revolut Business is hiring a Demand Generation Manager to build and scale our B2B pipeline. You'll own multi-channel demand gen campaigns across paid, email, webinars, and ABM. We need someone who can think strategically and execute tactically, with a strong command of marketing automation and analytics.",
+      "location": "London, UK (Hybrid/Remote)",
+      "site": "linkedin",
+      "fit_score": 9,
+      "score_reasoning": "Excellent fit — demand gen at a top UK fintech. Multi-channel campaign management, marketing automation, and analytics all align. Salary range is premium.",
+      "application_url": "https://uk.linkedin.com/jobs/view/demand-generation-manager-at-revolut-4129558821/apply",
+      "tailored_resume_path": "tailored_resumes/demand_gen_revolut.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\n\nSUMMARY\nDemand generation specialist with 4 years building multi-channel B2B campaigns. Experienced in paid acquisition, email nurture, webinars, and marketing automation with HubSpot and Salesforce Marketing Cloud.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Built demand gen programmes for B2B SaaS clients driving 200+ MQLs per month\n• Implemented HubSpot lead scoring and nurture workflows increasing SQL conversion by 28%\n• Managed ABM campaigns targeting enterprise accounts with personalised multi-touch sequences\n\nSKILLS\nDemand Generation, ABM, HubSpot, Salesforce Marketing Cloud, Email Marketing, Webinars, GA4, SQL\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol",
+      "cover_letter_path": "cover_letters/demand_gen_revolut.md",
+      "cover_letter_text": "Dear Hiring Manager,\n\nI'm applying for the Demand Generation Manager role at Revolut Business. I've spent the last four years building B2B demand gen programmes that deliver measurable pipeline, and I'd love to bring this expertise to Revolut.\n\nFrom lead scoring and nurture flows to ABM campaigns, I've built the full demand gen stack. My experience with HubSpot, Salesforce Marketing Cloud, and multi-channel campaigns means I can hit the ground running.\n\nBest regards,\nPriya Patel",
+      "applied_at": "2026-03-07T16:00:00.000000+00:00",
+      "apply_status": "applied",
+      "apply_error": null,
+      "discovered_at": "2026-03-06T11:33:18.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-06T11:33:18+00:00"},
+        {"event": "scored", "timestamp": "2026-03-06T12:00:00+00:00", "detail": "Score: 9/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-06T14:00:00+00:00"},
+        {"event": "cover_letter_generated", "timestamp": "2026-03-06T14:15:00+00:00"},
+        {"event": "applied", "timestamp": "2026-03-07T16:00:00+00:00", "detail": "Application submitted via LinkedIn"}
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.co.uk/job-listing/marketing-manager-bulb-JV_IC2671300_KO0,17.htm",
+      "title": "Marketing Manager — CRM & Lifecycle",
+      "salary": "£48,000–£60,000/yearly",
+      "description": "We're looking for a Marketing Manager to lead our CRM and lifecycle marketing. You'll design customer journeys, build email/push/in-app campaigns, and drive retention and engagement. Experience with marketing automation platforms (HubSpot, Braze, or similar) and segmentation is essential.",
+      "location": "London, UK (Remote)",
+      "site": "glassdoor",
+      "fit_score": 8,
+      "score_reasoning": "Strong fit — CRM and lifecycle marketing manager role. HubSpot experience and campaign management align well. Remote London role with good salary. Slight gap in push/in-app channel experience.",
+      "application_url": null,
+      "tailored_resume_path": "tailored_resumes/crm_lifecycle_manager.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\n\nSUMMARY\nCRM-focused marketing manager with hands-on experience building customer journeys, email campaigns, and automated nurture sequences using HubSpot and Mailchimp. 4 years driving engagement and retention.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Designed customer lifecycle journeys for 5 consumer brands, improving retention by 22%\n• Built and managed email automation workflows in HubSpot processing 50K+ contacts\n• Implemented segmentation strategies that increased email open rates by 35%\n\nSKILLS\nCRM, Lifecycle Marketing, HubSpot, Mailchimp, Email Automation, Segmentation, GA4, Looker Studio\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol",
+      "cover_letter_path": "cover_letters/crm_lifecycle_manager.md",
+      "cover_letter_text": "Dear Hiring Manager,\n\nI'm excited to apply for the Marketing Manager — CRM & Lifecycle role. Building customer journeys and optimising retention through data-driven automation is my passion.\n\nI've designed lifecycle programmes that improved retention by 22% and managed email automation for 50K+ contacts. I'm eager to bring this experience to your CRM team.\n\nBest regards,\nPriya Patel",
+      "applied_at": "2026-03-05T15:30:00.000000+00:00",
+      "apply_status": "applied",
+      "apply_error": null,
+      "discovered_at": "2026-03-02T16:40:55.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-02T16:40:55+00:00"},
+        {"event": "scored", "timestamp": "2026-03-02T17:00:00+00:00", "detail": "Score: 8/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-03T09:00:00+00:00"},
+        {"event": "cover_letter_generated", "timestamp": "2026-03-03T09:15:00+00:00"},
+        {"event": "applied", "timestamp": "2026-03-05T15:30:00+00:00", "detail": "Application submitted via Glassdoor"},
+        {"event": "viewed", "timestamp": "2026-03-06T10:00:00+00:00", "detail": "Application viewed by hiring manager"},
+        {"event": "replied", "timestamp": "2026-03-07T14:30:00+00:00", "detail": "Invited to first-round interview — 13 March"}
+      ]
+    },
+    {
+      "url": "https://uk.indeed.com/viewjob?jk=b2c3d4e5f6789012",
+      "title": "SEO Manager",
+      "salary": "£42,000–£55,000/yearly",
+      "description": "Comparethemarket is looking for an SEO Manager to lead our organic search strategy. You'll conduct keyword research, manage technical SEO audits, optimise on-page content, and build link acquisition strategies. Experience with Ahrefs or SEMrush and strong analytical skills required.",
+      "location": "London, UK (Hybrid)",
+      "site": "indeed",
+      "fit_score": 8,
+      "score_reasoning": "Good match — SEO manager at a major UK brand. Strong Ahrefs/SEMrush skills match. Slightly more technical SEO focus than candidate's primary experience, but solid overlap.",
+      "application_url": "https://uk.indeed.com/viewjob?jk=b2c3d4e5f6789012&apply",
+      "tailored_resume_path": "tailored_resumes/seo_manager_ctm.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\n\nSUMMARY\nSEO-focused marketer with 4 years driving organic growth through keyword strategy, technical audits, and content optimisation. Proficient in Ahrefs, SEMrush, and Google Search Console.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Led SEO strategies for 5 clients, growing organic traffic by an average of 45%\n• Conducted technical SEO audits resolving 200+ crawl issues per site\n• Built keyword research frameworks using Ahrefs to identify high-opportunity content gaps\n\nSKILLS\nSEO, Ahrefs, SEMrush, Google Search Console, Technical SEO, Content Strategy, WordPress, GA4\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol",
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-04T09:12:30.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-04T09:12:30+00:00"},
+        {"event": "scored", "timestamp": "2026-03-04T09:40:00+00:00", "detail": "Score: 8/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-04T11:00:00+00:00"}
+      ]
+    },
+    {
+      "url": "https://weworkremotely.com/remote-jobs/marketing-lead-paddle",
+      "title": "Marketing Lead — Paid Acquisition",
+      "salary": "£50,000–£65,000/yearly",
+      "description": "Paddle is hiring a Marketing Lead to scale our paid acquisition engine. You'll manage campaigns across Google, LinkedIn, and programmatic channels targeting B2B SaaS buyers. Strong analytical skills and experience with Salesforce/HubSpot integration required.",
+      "location": "Remote (UK/Europe)",
+      "site": "WeWorkRemotely",
+      "fit_score": 8,
+      "score_reasoning": "Strong fit — paid acquisition lead at a well-funded B2B SaaS company. Multi-channel campaign management and HubSpot experience align well. Fully remote role with strong salary.",
+      "application_url": null,
+      "tailored_resume_path": "tailored_resumes/marketing_lead_paddle.pdf",
+      "tailored_resume_text": "PRIYA PATEL\npriya.patel@example.co.uk | +44 7700 900123 | Bristol, UK\n\nSUMMARY\nPaid acquisition specialist with 4 years managing multi-channel B2B campaigns across Google, LinkedIn, and programmatic. Experienced with HubSpot and Salesforce integration for lead tracking and attribution.\n\nEXPERIENCE\nSenior Marketing Executive — Bright Pixel Agency (2023–Present)\n• Managed B2B paid campaigns across Google, LinkedIn, and programmatic for SaaS clients\n• Built HubSpot-to-Salesforce lead attribution system improving pipeline visibility by 40%\n• Optimised LinkedIn Ads campaigns reducing CPL by 25%\n\nSKILLS\nGoogle Ads, LinkedIn Ads, Programmatic, HubSpot, Salesforce, Lead Attribution, GA4, SQL\n\nEDUCATION\nBA (Hons) Marketing — University of Bristol",
+      "cover_letter_path": "cover_letters/marketing_lead_paddle.md",
+      "cover_letter_text": "Dear Hiring Manager,\n\nI'm excited to apply for the Marketing Lead role at Paddle. I've spent the last four years managing B2B paid acquisition campaigns across Google, LinkedIn, and programmatic channels — exactly the stack this role requires.\n\nMy experience integrating HubSpot with Salesforce for lead attribution means I understand the full funnel from click to closed deal. I'd love to discuss how I can scale Paddle's acquisition engine.\n\nBest regards,\nPriya Patel",
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-05T13:25:42.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-05T13:25:42+00:00"},
+        {"event": "scored", "timestamp": "2026-03-05T13:50:00+00:00", "detail": "Score: 8/10"},
+        {"event": "resume_tailored", "timestamp": "2026-03-05T15:00:00+00:00"},
+        {"event": "cover_letter_generated", "timestamp": "2026-03-05T15:15:00+00:00"}
+      ]
+    },
+    {
+      "url": "https://uk.linkedin.com/jobs/view/email-marketing-manager-at-asos-4127998234",
+      "title": "Email Marketing Manager",
+      "salary": "£42,000–£52,000/yearly",
+      "description": "ASOS is hiring an Email Marketing Manager to lead our email and push notification strategy. You'll design segmentation models, build automated journeys, and optimise engagement across our 20M+ customer base. Experience with ESP platforms and a data-driven mindset essential.",
+      "location": "London, UK (Hybrid)",
+      "site": "linkedin",
+      "fit_score": 8,
+      "score_reasoning": "Good fit — email marketing at a major UK retailer. Email automation and segmentation experience align. Large customer base offers great scope. Hybrid London role at reasonable salary.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-06T06:55:18.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-06T06:55:18+00:00"},
+        {"event": "scored", "timestamp": "2026-03-06T07:15:00+00:00", "detail": "Score: 8/10"}
+      ]
+    },
+    {
+      "url": "https://uk.indeed.com/viewjob?jk=c3d4e5f678901234",
+      "title": "Marketing Manager — Brand Partnerships",
+      "salary": "£45,000–£55,000/yearly",
+      "description": "Gymshark is looking for a Marketing Manager to lead brand partnerships and influencer marketing. You'll identify and manage partnerships with creators, athletes, and brands that align with our mission. Strong relationship-building skills and experience in the fitness/lifestyle space preferred.",
+      "location": "Solihull, UK (Hybrid)",
+      "site": "indeed",
+      "fit_score": 8,
+      "score_reasoning": "Solid match — marketing manager at a fast-growing UK brand. Partnerships and influencer marketing are adjacent skills. Hybrid role near Birmingham, slightly outside candidate's core channel expertise.",
+      "application_url": "https://uk.indeed.com/viewjob?jk=c3d4e5f678901234&apply",
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-03T15:42:08.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-03T15:42:08+00:00"},
+        {"event": "scored", "timestamp": "2026-03-03T16:00:00+00:00", "detail": "Score: 8/10"}
+      ]
+    },
+    {
+      "url": "https://www.glassdoor.co.uk/job-listing/product-marketing-manager-wise-JV_IC2671300_KO0,25.htm",
+      "title": "Product Marketing Manager",
+      "salary": "£52,000–£68,000/yearly",
+      "description": "Wise is hiring a Product Marketing Manager to own positioning, messaging, and go-to-market strategy for our business product. You'll work closely with product, design, and sales to drive adoption among SMBs. Experience in fintech or B2B SaaS and strong storytelling skills required.",
+      "location": "London, UK (Hybrid/Remote)",
+      "site": "glassdoor",
+      "fit_score": 8,
+      "score_reasoning": "Strong role at a top UK fintech. Product marketing requires different skills from performance marketing but candidate's strategic thinking and analytical skills transfer well. Premium salary.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-07T04:18:55.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-07T04:18:55+00:00"},
+        {"event": "scored", "timestamp": "2026-03-07T04:40:00+00:00", "detail": "Score: 8/10"}
+      ]
+    },
+    {
+      "url": "https://wellfound.com/jobs/growth-marketer-cleo-ai",
+      "title": "Growth Marketer",
+      "salary": "£40,000–£52,000/yearly",
+      "description": "Cleo AI is looking for a Growth Marketer to drive user acquisition and activation for our AI-powered financial assistant. You'll run experiments across paid and organic channels, analyse funnel data, and work with product to optimise onboarding. Fast-paced startup environment.",
+      "location": "London, UK (Remote)",
+      "site": "Wellfound",
+      "fit_score": 8,
+      "score_reasoning": "Good fit — growth role at an exciting AI fintech startup. Paid + organic channels, funnel analysis, and experimentation mindset align well. Remote London with competitive startup salary.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-04T20:08:33.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-04T20:08:33+00:00"},
+        {"event": "scored", "timestamp": "2026-03-04T20:30:00+00:00", "detail": "Score: 8/10"}
+      ]
+    },
+    {
+      "url": "https://weworkremotely.com/remote-jobs/senior-marketing-exec-checkout",
+      "title": "Senior Marketing Executive",
+      "salary": "£40,000–£50,000/yearly",
+      "description": "Checkout.com is hiring a Senior Marketing Executive to support our demand generation team. You'll execute multi-channel campaigns, manage event logistics, create marketing collateral, and support ABM programmes. A great stepping stone into marketing management.",
+      "location": "London, UK (Hybrid)",
+      "site": "WeWorkRemotely",
+      "fit_score": 8,
+      "score_reasoning": "Strong match — senior exec role at a major UK fintech is a lateral move with growth potential. Multi-channel campaigns and demand gen support align perfectly with current experience.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-02T09:15:44.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-02T09:15:44+00:00"},
+        {"event": "scored", "timestamp": "2026-03-02T09:40:00+00:00", "detail": "Score: 8/10"}
+      ]
+    },
+    {
+      "url": "https://startup.jobs/marketing-manager-seedlegals",
+      "title": "Marketing Manager",
+      "salary": "£45,000–£55,000/yearly",
+      "description": "SeedLegals is looking for a Marketing Manager to lead our content, SEO, and demand gen efforts. You'll build and execute a marketing strategy that drives awareness and leads for our legal tech platform. Startup experience and a hands-on approach essential.",
+      "location": "London, UK (Hybrid/Remote)",
+      "site": "Startup.jobs",
+      "fit_score": 7,
+      "score_reasoning": "Good fit — marketing manager at a growing UK startup. Content + demand gen + SEO match well. Legal tech is a new domain but transferable skills are strong.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-05T16:30:22.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-05T16:30:22+00:00"},
+        {"event": "scored", "timestamp": "2026-03-05T16:50:00+00:00", "detail": "Score: 7/10"}
+      ]
+    },
+    {
+      "url": "https://uk.linkedin.com/jobs/view/social-media-manager-at-brewdog-4126445123",
+      "title": "Social Media Manager",
+      "salary": "£35,000–£42,000/yearly",
+      "description": "BrewDog is hiring a Social Media Manager to lead our organic social strategy across Instagram, TikTok, Twitter, and LinkedIn. You'll create content, manage the editorial calendar, and build community engagement. Passion for craft beer and bold brand voice a must.",
+      "location": "Edinburgh, UK (Remote)",
+      "site": "linkedin",
+      "fit_score": 7,
+      "score_reasoning": "Decent fit — social media management at a fun UK brand. Social is adjacent to candidate's core paid/performance skills. Lower salary than target but good brand exposure. Remote Edinburgh.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-03T11:20:10.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-03T11:20:10+00:00"},
+        {"event": "scored", "timestamp": "2026-03-03T11:45:00+00:00", "detail": "Score: 7/10"}
+      ]
+    },
+    {
+      "url": "https://uk.indeed.com/viewjob?jk=d4e5f67890123456",
+      "title": "Marketing Analyst",
+      "salary": "£35,000–£45,000/yearly",
+      "description": "Sky is hiring a Marketing Analyst to support our consumer marketing team with campaign performance analysis, reporting, and insights. You'll build dashboards, run attribution modelling, and provide actionable recommendations. SQL and Google Analytics experience required.",
+      "location": "Osterley, UK (Hybrid)",
+      "site": "indeed",
+      "fit_score": 7,
+      "score_reasoning": "Good analytical fit — marketing analyst at Sky. GA4 and SQL skills match. More analytics-focused than candidate's manager-level ambitions but a solid role at a major brand.",
+      "application_url": "https://uk.indeed.com/viewjob?jk=d4e5f67890123456&apply",
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-01T20:45:33.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-01T20:45:33+00:00"},
+        {"event": "scored", "timestamp": "2026-03-01T21:00:00+00:00", "detail": "Score: 7/10"}
+      ]
+    },
+    {
+      "url": "https://remotive.com/remote-jobs/marketing-coordinator-typeform",
+      "title": "Marketing Coordinator",
+      "salary": "£30,000–£38,000/yearly",
+      "description": "Typeform is hiring a Marketing Coordinator to support our EMEA marketing team. You'll help execute campaigns, manage vendor relationships, coordinate events, and maintain our marketing calendar. Great opportunity to grow into a marketing manager role.",
+      "location": "Remote (UK/EMEA)",
+      "site": "Remotive",
+      "fit_score": 7,
+      "score_reasoning": "Decent fit — coordinator role at a global SaaS company. Below candidate's current seniority level but could be a foot in the door at a great company. Remote EMEA is flexible.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-06T18:22:47.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-06T18:22:47+00:00"},
+        {"event": "scored", "timestamp": "2026-03-06T18:45:00+00:00", "detail": "Score: 7/10"}
+      ]
+    },
+    {
+      "url": "https://talent.com/view/marketing-operations-manager-hubspot-uk",
+      "title": "Marketing Operations Manager",
+      "salary": "£48,000–£60,000/yearly",
+      "description": "HubSpot is hiring a Marketing Ops Manager for our EMEA team. You'll manage our marketing tech stack, build reporting infrastructure, maintain data hygiene, and support campaign execution. Deep HubSpot platform expertise and experience with Salesforce integration required.",
+      "location": "London, UK (Remote)",
+      "site": "Talent.com",
+      "fit_score": 7,
+      "score_reasoning": "Solid fit — marketing ops at HubSpot itself. Strong HubSpot skills match perfectly. More ops-focused than candidate's growth/campaign experience but great salary and brand.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-07T07:10:05.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-07T07:10:05+00:00"},
+        {"event": "scored", "timestamp": "2026-03-07T07:30:00+00:00", "detail": "Score: 7/10"}
+      ]
+    },
+    {
+      "url": "https://remoteok.com/remote-jobs/ppc-executive-uk-remote",
+      "title": "PPC Executive",
+      "salary": "£28,000–£35,000/yearly",
+      "description": "A fast-growing UK e-commerce brand is hiring a PPC Executive to manage Google Ads and Meta campaigns. You'll optimise campaigns, manage budgets, and report on performance. Google Ads certification preferred.",
+      "location": "Remote (UK)",
+      "site": "RemoteOK",
+      "fit_score": 7,
+      "score_reasoning": "Skills match on PPC but this is below candidate's seniority and salary expectations. Could be a good role for someone earlier in their career. Remote UK is convenient.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-02T12:35:19.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-02T12:35:19+00:00"},
+        {"event": "scored", "timestamp": "2026-03-02T12:55:00+00:00", "detail": "Score: 7/10"}
+      ]
+    },
+    {
+      "url": "https://uk.indeed.com/viewjob?jk=e5f6789012345678",
+      "title": "Community Manager",
+      "salary": "£30,000–£38,000/yearly",
+      "description": "Monzo is hiring a Community Manager to grow and engage our community of 8M+ customers. You'll manage our online community spaces, create engaging content, and surface customer feedback to product teams. Passion for fintech and community building essential.",
+      "location": "London, UK (Remote)",
+      "site": "indeed",
+      "fit_score": 6,
+      "score_reasoning": "Partial match — community management at Monzo is a great brand but different from candidate's core performance marketing skills. Lower salary than target. Could be a foot in the door at Monzo.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-04T23:55:12.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-04T23:55:12+00:00"},
+        {"event": "scored", "timestamp": "2026-03-05T00:15:00+00:00", "detail": "Score: 6/10"}
+      ]
+    },
+    {
+      "url": "https://himalayas.app/jobs/marketing-assistant-remote-uk",
+      "title": "Marketing Assistant",
+      "salary": "£24,000–£30,000/yearly",
+      "description": "A growing SaaS startup is hiring a Marketing Assistant to support the marketing team with content creation, social media scheduling, and campaign admin. Entry-level role with training provided. Must be UK-based.",
+      "location": "Remote (UK)",
+      "site": "Himalayas",
+      "fit_score": 6,
+      "score_reasoning": "Below candidate's experience level — marketing assistant role when targeting manager positions. Salary significantly under expectations. Only relevant as a backup option.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-01T14:08:55.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-01T14:08:55+00:00"},
+        {"event": "scored", "timestamp": "2026-03-01T14:30:00+00:00", "detail": "Score: 6/10"}
+      ]
+    },
+    {
+      "url": "https://justremote.co/remote-jobs/copywriter-fintech-uk",
+      "title": "Copywriter — Fintech",
+      "salary": "£32,000–£40,000/yearly",
+      "description": "A UK fintech is hiring a Copywriter to create compelling product copy, landing pages, email sequences, and ad creative. You'll work with the marketing and product teams to craft messaging that converts. Portfolio of B2C copywriting work required.",
+      "location": "Remote (UK)",
+      "site": "JustRemote",
+      "fit_score": 6,
+      "score_reasoning": "Partial fit — copywriting is adjacent to marketing management but more execution-focused. Lower salary and seniority than candidate's target. Good for someone pivoting into content.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-03T22:18:40.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-03T22:18:40+00:00"},
+        {"event": "scored", "timestamp": "2026-03-03T22:40:00+00:00", "detail": "Score: 6/10"}
+      ]
+    },
+    {
+      "url": "https://arc.dev/remote-jobs/marketing-data-analyst-uk",
+      "title": "Marketing Data Analyst",
+      "salary": "£35,000–£45,000/yearly",
+      "description": "A remote-first analytics consultancy is hiring a Marketing Data Analyst. You'll build marketing dashboards, run attribution analyses, and create automated reporting for clients across retail, SaaS, and fintech. SQL, Python, and Looker/Tableau experience required.",
+      "location": "Remote (UK/Europe)",
+      "site": "Arc.dev",
+      "fit_score": 6,
+      "score_reasoning": "Partial match — data analyst role when candidate targets management. SQL and analytics skills overlap but this is more technical than the candidate's preferred path. Remote flexibility is good.",
+      "application_url": null,
+      "tailored_resume_path": null,
+      "tailored_resume_text": null,
+      "cover_letter_path": null,
+      "cover_letter_text": null,
+      "applied_at": null,
+      "apply_status": null,
+      "apply_error": null,
+      "discovered_at": "2026-03-02T05:42:18.000000+00:00",
+      "campaign_activity": [
+        {"event": "discovered", "timestamp": "2026-03-02T05:42:18+00:00"},
+        {"event": "scored", "timestamp": "2026-03-02T06:00:00+00:00", "detail": "Score: 6/10"}
+      ]
+    }
+  ]
+}
